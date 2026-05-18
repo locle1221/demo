@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|d:\\tung_huy\\final\\final_user_interface\\user_interface\\user_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|d:\\tung_huy\\final\\final_user_interface\\user_interface\\user_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\firebasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\Module_Fore.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Module_Fore.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\detailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\detailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\detailform_fore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\detailform_fore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\sqlitehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\sqlitehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\sheetrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\sheetrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\detailform_fore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\detailform_fore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\user_interface\\detailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F634D29-C8F6-4A4C-A0AB-D84E4B9AC263}|User_Interface\\User_Interface.csproj|solutionrelative:user_interface\\detailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 90,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\Form1.cs",
+              "RelativeDocumentMoniker": "User_Interface\\Form1.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\Form1.cs",
+              "RelativeToolTip": "User_Interface\\Form1.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAAAAC4BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:45:10.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetailForm_Fore.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm_Fore.cs",
+              "RelativeDocumentMoniker": "User_Interface\\DetailForm_Fore.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm_Fore.cs",
+              "RelativeToolTip": "User_Interface\\DetailForm_Fore.cs",
+              "ViewState": "AgIAAHABAAAAAAAAAAAAwG8BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:52:33.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetailForm.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm.cs",
+              "RelativeDocumentMoniker": "User_Interface\\DetailForm.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm.cs",
+              "RelativeToolTip": "User_Interface\\DetailForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwD0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:49:07.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirebaseHelper.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\FirebaseHelper.cs",
+              "RelativeDocumentMoniker": "User_Interface\\FirebaseHelper.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\FirebaseHelper.cs",
+              "RelativeToolTip": "User_Interface\\FirebaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:42:01.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Module_Fore.py",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\Module_Fore.py",
+              "RelativeDocumentMoniker": "Module_Fore.py",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\Module_Fore.py",
+              "RelativeToolTip": "Module_Fore.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-15T12:36:28.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SQLiteHelper.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\SQLiteHelper.cs",
+              "RelativeDocumentMoniker": "User_Interface\\SQLiteHelper.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\SQLiteHelper.cs",
+              "RelativeToolTip": "User_Interface\\SQLiteHelper.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowEgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:30:17.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SheetRow.cs",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\SheetRow.cs",
+              "RelativeDocumentMoniker": "User_Interface\\SheetRow.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\SheetRow.cs",
+              "RelativeToolTip": "User_Interface\\SheetRow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:29:01.119Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 397,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\Form1.cs",
+              "RelativeDocumentMoniker": "User_Interface\\Form1.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\Form1.cs [Design]",
+              "RelativeToolTip": "User_Interface\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:43:19.835Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DetailForm.cs [Design]",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm.cs",
+              "RelativeDocumentMoniker": "User_Interface\\DetailForm.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm.cs [Design]",
+              "RelativeToolTip": "User_Interface\\DetailForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T11:47:30.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetailForm_Fore.cs [Design]",
+              "DocumentMoniker": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm_Fore.cs",
+              "RelativeDocumentMoniker": "User_Interface\\DetailForm_Fore.cs",
+              "ToolTip": "D:\\Tung_Huy\\Final\\Final_User_Interface\\User_Interface\\User_Interface\\DetailForm_Fore.cs [Design]",
+              "RelativeToolTip": "User_Interface\\DetailForm_Fore.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:46:51.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

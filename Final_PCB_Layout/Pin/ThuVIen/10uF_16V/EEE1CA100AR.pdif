@@ -1,0 +1,235 @@
+;Proteus Design Interchange Format
+
+(PDIF
+  (vendor "Labcenter Electronics")
+  (version 1 0)
+  (library
+    (part "EEE1CA100AR"
+      (family "CAP")
+      (package "CAP_EEE1CA100AR")
+      (description "_10µF_16V_Aluminum_Electrolytic_Capacitors_Radial,_Can_-_SMD_2000_Hrs_@_85°C_")
+      (attribute "PKG_TYPE" "CAP_EEE1CA100AR")
+      (attribute "MF" "Panasonic")
+      (attribute "MAXIMUM_PACKAGE_HEIGHT" "5.4mm")
+      (attribute "PACKAGE" "RADIAL-2_Panasonic")
+      (attribute "PRICE" "None")
+      (attribute "CHECK_PRICES" "https://www.snapeda.com/parts/EEE1CA100AR/Panasonic/view-part/?ref=eda")
+      (attribute "STANDARD" "Manufacturer_Recommendations")
+      (attribute "PARTREV" "10-Oct-19")
+      (attribute "SNAPEDA_LINK" "https://www.snapeda.com/parts/EEE1CA100AR/Panasonic/view-part/?ref=snap")
+      (attribute "MP" "EEE1CA100AR")
+      (attribute "PURCHASE-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=5796922&manufacturer=Panasonic&part_name=EEE1CA100AR&search_term=10uf_16v_smd")
+      (attribute "AVAILABILITY" "Not_in_stock")
+      (attribute "MANUFACTURER" "Panasonic")
+      (gate
+        (swap 1)
+        (symbol "EEE1CA100AR")
+        (pin "1" 1 (type PS))
+        (pin "2" 2 (type PS))
+      )
+    )
+    (symbol "EEE1CA100AR"
+      (units THOU)
+      (graphic
+        (stroke 10.0)
+        (path
+          (arc (pt 90 100) (pt 58.47 -174.34) (pt 407.16 174.34) (start 70) (sweep 145))
+          (pt 90 -100)
+        )
+      )
+      (graphic
+        (stroke 10.0)
+        (path (pt 20.0 100.0) (pt 20.0 0.0))
+      )
+      (graphic
+        (stroke 1)
+        (path (pt -46.18 -55.31) (pt -11.18 -55.31) (pt -11.18 -60.31) (pt -46.18 -60.31) (pt -46.18 -55.31) (closed))
+      )
+      (graphic
+        (stroke 1)
+        (path (pt -31.18 -40.31) (pt -26.18 -40.31) (pt -26.18 -75.31) (pt -31.18 -75.31) (pt -31.18 -40.31) (closed))
+      )
+      (graphic
+        (stroke 10.0)
+        (path (pt 20.0 0.0) (pt 20.0 -100.0))
+      )
+      (graphic
+        (stroke 6.0)
+        (path (pt 0.0 0.0) (pt 20.0 0.0))
+      )
+      (graphic
+        (stroke 6.0)
+        (path (pt 100.0 0.0) (pt 60.0 0.0))
+      )
+      (terminal
+        (body (symbol "PIN_R0_U_L100") (pt -100.0 0.0) (rot 0) (mir 0) (visible true))
+        (name (pt 139.37 0.0) (rot 0) (just MIDDLE LEFT) (visible false))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE LEFT) (visible false))
+      )
+      (terminal
+        (body (symbol "PIN_R180_U_L100") (pt 200.0 0.0) (rot 0) (mir 0) (visible true))
+        (name (pt -139.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible false))
+        (number (pt -39.37 0.0) (rot 0) (just MIDDLE RIGHT) (visible false))
+      )
+    )
+    (symbol "PIN_R0_U_L100"
+      (units THOU)
+      (graphic
+        (stroke 6.5)
+        (path (pt 0.0 0.0) (pt 100.0 0.0))
+      )
+    )
+    (symbol "PIN_R180_U_L100"
+      (units THOU)
+      (graphic
+        (stroke 6.5)
+        (path (pt 0.0 0.0) (pt -100.0 0.0))
+      )
+    )
+    (package "CAP_EEE1CA100AR"
+      (units THOU)
+      (layer TSLK
+        (graphic
+          (stroke 5.0)
+          (path (pt -84.65 -57.09) (pt -57.09 -84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -57.09 -84.65) (pt 84.65 -84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt 84.65 84.65) (pt -57.09 84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -57.09 84.65) (pt -84.65 57.09))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -84.65 57.09) (pt -84.65 44.09))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -84.65 -44.09) (pt -84.65 -57.09))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt 84.65 44.09) (pt 84.65 84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt 84.65 -84.65) (pt 84.65 -44.09))
+        )
+        (graphic
+          (stroke 7.87)
+          (circle (pt -127.95 57.09) (pt -120.08 57.09))
+        )
+      )
+      (layer TASM
+        (graphic
+          (stroke 5.0)
+          (path (pt -84.65 57.09) (pt -84.65 -57.09))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -84.65 -57.09) (pt -57.09 -84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -57.09 -84.65) (pt 84.65 -84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt 84.65 -84.65) (pt 84.65 84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt 84.65 84.65) (pt -57.09 84.65))
+        )
+        (graphic
+          (stroke 5.0)
+          (path (pt -57.09 84.65) (pt -84.65 57.09))
+        )
+        (graphic
+          (stroke 7.87)
+          (circle (pt -127.95 57.09) (pt -120.08 57.09))
+        )
+      )
+      (layer OCCA
+        (graphic
+          (stroke 1.97)
+          (path (pt -127.95 41.34) (pt -94.49 41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 94.49 41.34) (pt 127.95 41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 127.95 41.34) (pt 127.95 -41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 127.95 -41.34) (pt 94.49 -41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -94.49 -41.34) (pt -127.95 -41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -127.95 -41.34) (pt -127.95 41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -94.49 41.34) (pt -94.49 62.01))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -94.49 62.01) (pt -62.01 94.49))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -62.01 94.49) (pt 94.49 94.49))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 94.49 94.49) (pt 94.49 41.34))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 94.49 -41.34) (pt 94.49 -94.49))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt 94.49 -94.49) (pt -62.01 -94.49))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -62.01 -94.49) (pt -94.49 -62.01))
+        )
+        (graphic
+          (stroke 1.97)
+          (path (pt -94.49 -62.01) (pt -94.49 -41.34))
+        )
+      )
+      (leg 1 (pt -68.9 0) (padstack 1))
+      (leg 2 (pt 68.9 0) (padstack 2))
+      (padstack 1
+        (pad (layer TCOP) (rectf 62.99 98.43 0 0.0 0))
+        (pad (layer TRES) (rectf 62.99 98.43 0 0.0 0))
+        (pad (layer TPST) (rectf 62.99 98.43 0 0.0 0))
+      )
+      (padstack 2
+        (pad (layer TCOP) (rectf 62.99 98.43 0 0.0 0))
+        (pad (layer TRES) (rectf 62.99 98.43 0 0.0 0))
+        (pad (layer TPST) (rectf 62.99 98.43 0 0.0 0))
+      )
+      (model EEE1CA100AR.step
+        (euler 0 0 0)
+        (offset 0 0 0)
+      )
+    )
+  )
+)
